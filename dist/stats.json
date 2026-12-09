@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-08T14:19:12+00:00",
-  "source_snapshot_sha256": "74f403379a7fcbe9a0a885a90f9a4ed33ed2841596a25f0d6486669a86e44a43",
+  "generated_at": "2026-12-09T16:33:34+00:00",
+  "source_snapshot_sha256": "4f9b00c96ee547e91a06b2a9d9682329cb04837a4ad1a501f2ab1f3d602ab85a",
   "source_count": 96,
   "skipped_sources": [],
-  "source_block_rules_total": 13886797,
-  "unique_block_domains_before_semantic_deduplication": 7718929,
-  "duplicate_block_rules_removed": 6167868,
-  "descendant_block_rules_removed": 1684699,
-  "allow_conflicts_removed": 224259,
-  "final_block_rules": 5809971,
-  "final_allow_rules": 3735,
+  "source_block_rules_total": 13927215,
+  "unique_block_domains_before_semantic_deduplication": 7742042,
+  "duplicate_block_rules_removed": 6185173,
+  "descendant_block_rules_removed": 1685514,
+  "allow_conflicts_removed": 224529,
+  "final_block_rules": 5831999,
+  "final_allow_rules": 3737,
   "sources": [
     {
       "name": "HaGeZi Multi PRO mini",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt",
-      "download_bytes": 2897373,
-      "block_rules": 122514,
+      "download_bytes": 2908539,
+      "block_rules": 122915,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "09de20d235251da6fc101c03c23f0a31c3347f38ae5dd9d65051d5f99b459592",
+      "sha256": "fba5171f57be9d5e882aee9bc913a38930b6f4e155488fd113e228aefba7c0e9",
       "rules_unique_to_this_source": 1
     },
     {
       "name": "HaGeZi Threat Intelligence Feeds mini",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt",
-      "download_bytes": 2733354,
-      "block_rules": 129153,
+      "download_bytes": 2715614,
+      "block_rules": 127535,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "88c5f2ecd4d66e3d2937eba32ff56794d25530ca40b944840dab40baecdc0aa8",
+      "sha256": "596382e2f422bd9655efa14db09e8dc8522a100c4645068a89c85840e80264e8",
       "rules_unique_to_this_source": 0
     },
     {
       "name": "HaGeZi DoH/VPN/TOR/Proxy bypass - DoH only",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh.txt",
-      "download_bytes": 75525,
-      "block_rules": 3591,
+      "download_bytes": 75493,
+      "block_rules": 3589,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "7c090b0d97bcc9aeac2a7d8b469537b4bf7781ced668f4c66a94d1e8c5147efd",
+      "sha256": "980591cf163709aa1b2d0900a945dd511b37791313ffbebe776f4bdc69bbed41",
       "rules_unique_to_this_source": 260
     },
     {
       "name": "oisd big",
       "url": "https://big.oisd.nl",
-      "download_bytes": 4886405,
-      "block_rules": 216695,
+      "download_bytes": 4941933,
+      "block_rules": 219048,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "38de50aa5759ae2947b2f0dd3ead0cb4c8ef8b6f147bcb23560ac3fae386f767",
-      "rules_unique_to_this_source": 9
+      "sha256": "92c4443a6efb49c675483f900cabb88a8d2b907cc86c5175451a6bbef959d8bc",
+      "rules_unique_to_this_source": 14
     },
     {
       "name": "AdGuard DNS filter",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "download_bytes": 4944816,
-      "block_rules": 201290,
-      "allow_rules": 183,
+      "download_bytes": 4954336,
+      "block_rules": 201708,
+      "allow_rules": 184,
       "ignored_lines": 656,
-      "sha256": "96702661d86717fe5a26df4a3efa14f1968ff8f020e092e6817119ebb2595d0d",
-      "rules_unique_to_this_source": 415
+      "sha256": "ce0fbc30ea9c2f71773eef5001b609df31559642ff63751d83e0d9c4f5adbc17",
+      "rules_unique_to_this_source": 403
     },
     {
       "name": "StevenBlack hosts",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "download_bytes": 2457086,
-      "block_rules": 80610,
+      "download_bytes": 2654353,
+      "block_rules": 87681,
       "allow_rules": 0,
       "ignored_lines": 14,
-      "sha256": "cc5dc3789a79e52e5db1e4c961d2c90688d9814f78a8635e77e967b637908e84",
+      "sha256": "b5ad17b21644f43ea6812e81d13315ce3805e71c02dd5b6ba7ab743a4c7a90d1",
       "rules_unique_to_this_source": 0
     },
     {
@@ -119,7 +119,7 @@
       "allow_rules": 0,
       "ignored_lines": 4,
       "sha256": "0b173f72f93228b9520ff1ba73afd5d8943676d0e16af920b7adae868a58e299",
-      "rules_unique_to_this_source": 369357
+      "rules_unique_to_this_source": 369356
     },
     {
       "name": "v.firebog.net \u2014 AdguardDNS.txt",
@@ -129,17 +129,17 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "3f3f26e38104331e14a6848ade2d46f70c8335ca9ad63e70ad788d3a1d4d7606",
-      "rules_unique_to_this_source": 2581
+      "rules_unique_to_this_source": 2593
     },
     {
       "name": "raw.githubusercontent.com \u2014 KADhosts.txt",
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
-      "download_bytes": 1765884,
-      "block_rules": 55875,
+      "download_bytes": 1847968,
+      "block_rules": 58654,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "26992552d072d5d41db396a4ffa8715400bc7b68fde3c04bdf9eced014ced333",
-      "rules_unique_to_this_source": 2453
+      "sha256": "2db4ce9fc90d3a16479c1a6725bdc984c0710603a42429ef78c01799e84af99a",
+      "rules_unique_to_this_source": 425
     },
     {
       "name": "raw.githubusercontent.com \u2014 hosts",
@@ -229,7 +229,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "0c68d4a0deb0c68e1caffd11153ad98c7485c9db706459166d87e0928b5eb7ee",
-      "rules_unique_to_this_source": 408791
+      "rules_unique_to_this_source": 408706
     },
     {
       "name": "v.firebog.net \u2014 RPiList-Phishing.txt",
@@ -279,7 +279,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "bf23271a8dab547e6aeff1940d1a4d1263940c92fc3a5d1e299779a3ca712692",
-      "rules_unique_to_this_source": 68637
+      "rules_unique_to_this_source": 68634
     },
     {
       "name": "blocklistproject.github.io \u2014 fraud.txt",
@@ -289,7 +289,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "6bb74f2803e5fcf6e7fef7bd3bb71d89688d2277864bc0055d2e400f3891b3ab",
-      "rules_unique_to_this_source": 227450
+      "rules_unique_to_this_source": 227443
     },
     {
       "name": "blocklistproject.github.io \u2014 malware.txt",
@@ -299,7 +299,7 @@
       "allow_rules": 0,
       "ignored_lines": 573,
       "sha256": "0b439fa1a71f1482eaf922321ee7c824beabebdd81173b68ead7e4ffa07e0115",
-      "rules_unique_to_this_source": 1576096
+      "rules_unique_to_this_source": 1575293
     },
     {
       "name": "blocklistproject.github.io \u2014 phishing.txt",
@@ -309,7 +309,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "4407e6b9af2fa1e4def92ed523643a3380448fde81837341ffc596c6e781f134",
-      "rules_unique_to_this_source": 174110
+      "rules_unique_to_this_source": 174096
     },
     {
       "name": "blocklistproject.github.io \u2014 ransomware.txt",
@@ -339,7 +339,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "f1de1c81739ce2480b1dea890e9be6a1212008b19318b585102cc64e7013b0f1",
-      "rules_unique_to_this_source": 67043
+      "rules_unique_to_this_source": 67033
     },
     {
       "name": "blocklistproject.github.io \u2014 smart-tv.txt",
@@ -359,7 +359,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "05369cce99718349a5303fb9ec58f0409697ecf8b13bacf1bcde88ef1bc8ef8e",
-      "rules_unique_to_this_source": 27660
+      "rules_unique_to_this_source": 27658
     },
     {
       "name": "raw.githubusercontent.com \u2014 th_list.txt",
@@ -374,11 +374,11 @@
     {
       "name": "raw.githubusercontent.com \u2014 abpvn_ublock.txt",
       "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_ublock.txt",
-      "download_bytes": 52342,
+      "download_bytes": 52282,
       "block_rules": 250,
       "allow_rules": 51,
       "ignored_lines": 828,
-      "sha256": "594b6b9eebbb172c05513d0032821f1bbac00a0633bc46116fa455b26cbdadfd",
+      "sha256": "0561b5770acce76c6a893a649164e53c24181e01cbb502170fe40b0169563553",
       "rules_unique_to_this_source": 1
     },
     {
@@ -394,12 +394,12 @@
     {
       "name": "raw.githubusercontent.com \u2014 adblock_auto_lite.txt",
       "url": "https://raw.githubusercontent.com/lingeringsound/adblock_auto/main/Rules/adblock_auto_lite.txt",
-      "download_bytes": 2758288,
-      "block_rules": 37997,
-      "allow_rules": 318,
-      "ignored_lines": 19668,
-      "sha256": "1c79a0b441fa29cace7100adcbdf8c43da1ca5aad4338b92ca47c5137c8c40f6",
-      "rules_unique_to_this_source": 3390
+      "download_bytes": 2754564,
+      "block_rules": 38072,
+      "allow_rules": 314,
+      "ignored_lines": 19579,
+      "sha256": "acc23d8d7516e083245df1997c01d10b00f6017cd8332ba45a3698bd40793051",
+      "rules_unique_to_this_source": 3389
     },
     {
       "name": "raw.githubusercontent.com \u2014 malicious-sites.txt",
@@ -444,12 +444,12 @@
     {
       "name": "raw.githubusercontent.com \u2014 filters-2026.txt",
       "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2026.txt",
-      "download_bytes": 121365,
+      "download_bytes": 121466,
       "block_rules": 214,
       "allow_rules": 42,
-      "ignored_lines": 1113,
-      "sha256": "696943fa0438ab6f2292e8d4dd16870665a50ed29d16da069bc9a66c947c8f3a",
-      "rules_unique_to_this_source": 72
+      "ignored_lines": 1115,
+      "sha256": "6f505cec8769f34ce5cf915d346d624b4509567b61ee09f4eafb4321a75f033a",
+      "rules_unique_to_this_source": 71
     },
     {
       "name": "raw.githubusercontent.com \u2014 adservers.txt",
@@ -474,11 +474,11 @@
     {
       "name": "abpvn.com \u2014 abpvn-fN2BbD.txt",
       "url": "https://abpvn.com/filter/abpvn-fN2BbD.txt?adguard",
-      "download_bytes": 55314,
+      "download_bytes": 55254,
       "block_rules": 249,
       "allow_rules": 52,
       "ignored_lines": 829,
-      "sha256": "2786b152963a3e72df22da926ecbfb655868020a54a1bba48812cf47d306e6ea",
+      "sha256": "651668d18f5f36797303745ba7ddf88b27e90bf5239848f79f1e74a26f8c9c8e",
       "rules_unique_to_this_source": 0
     },
     {
@@ -489,7 +489,7 @@
       "allow_rules": 0,
       "ignored_lines": 2,
       "sha256": "01ea6dc783c749f0bf69e273a2e86d0d48c4bd41916eb03dbbe62b83893df1ac",
-      "rules_unique_to_this_source": 5583
+      "rules_unique_to_this_source": 5584
     },
     {
       "name": "raw.githubusercontent.com \u2014 filters.txt",
@@ -534,12 +534,12 @@
     {
       "name": "filters.adtidy.org \u2014 2.txt",
       "url": "https://filters.adtidy.org/mac_v2/filters/2.txt",
-      "download_bytes": 7445537,
-      "block_rules": 69862,
-      "allow_rules": 3775,
-      "ignored_lines": 47892,
-      "sha256": "bbb5114ee0dc55fa047d724545dc4651ff70fd5e162e660d93a2ae8025b86b88",
-      "rules_unique_to_this_source": 3005
+      "download_bytes": 7461686,
+      "block_rules": 70265,
+      "allow_rules": 3776,
+      "ignored_lines": 47910,
+      "sha256": "f8f374ed2f2f94273a4b924dd58edcfd72872c48441a619b2147d0381635360c",
+      "rules_unique_to_this_source": 3017
     },
     {
       "name": "raw.githubusercontent.com \u2014 hosts",
@@ -554,12 +554,12 @@
     {
       "name": "malware-filter.gitlab.io \u2014 urlhaus-filter-hosts.txt",
       "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt",
-      "download_bytes": 70862,
-      "block_rules": 2469,
+      "download_bytes": 70969,
+      "block_rules": 2481,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "742442a698bbb15f9fbcb1e450bb95bb135f1bb145f2f4c90e6c04c29182c2ea",
-      "rules_unique_to_this_source": 362
+      "sha256": "3ee791b8cc5562582ca67dce220d63a0958aeedcc78c9f405003fc822026523e",
+      "rules_unique_to_this_source": 374
     },
     {
       "name": "media.githubusercontent.com \u2014 all_domains.txt",
@@ -569,27 +569,27 @@
       "allow_rules": 0,
       "ignored_lines": 631,
       "sha256": "a9d0caf4eaaa91a2f08ffd57a9a49c97699d5ad3663218245b77a27cd8208178",
-      "rules_unique_to_this_source": 64169
+      "rules_unique_to_this_source": 66564
     },
     {
       "name": "dbl.ipfire.org \u2014 hosts.txt",
       "url": "https://dbl.ipfire.org/lists/ads/hosts.txt",
-      "download_bytes": 832002,
-      "block_rules": 32711,
+      "download_bytes": 832068,
+      "block_rules": 32714,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "230590d4f8f14d54b5c5cdcdd11981a8e2ad4359b1ab9ba6e2d7ad263dacf18a",
-      "rules_unique_to_this_source": 1443
+      "sha256": "bbd02c017a20af77830999aa3d7b3a36eff56d11e2e7018bd610eb65a81fd68f",
+      "rules_unique_to_this_source": 1440
     },
     {
       "name": "dbl.ipfire.org \u2014 hosts.txt",
       "url": "https://dbl.ipfire.org/lists/phishing/hosts.txt",
-      "download_bytes": 13085650,
-      "block_rules": 456963,
+      "download_bytes": 13150060,
+      "block_rules": 459084,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "767e2020b5370451ab13a0a12c77715a46f3f8d78f205016c7df6beb4372b24b",
-      "rules_unique_to_this_source": 169363
+      "sha256": "ac9dde80236955e72ee3fef21157b74cf2dcbc6dd7f4f23e3886fc1c3fe08351",
+      "rules_unique_to_this_source": 169311
     },
     {
       "name": "dbl.ipfire.org \u2014 hosts.txt",
@@ -604,42 +604,42 @@
     {
       "name": "gitlab.com \u2014 pro.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/pro.txt",
-      "download_bytes": 5342873,
-      "block_rules": 230768,
+      "download_bytes": 5392792,
+      "block_rules": 233308,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "abb915c1b98b06f4b81204647c5ee6874cca422c4508d988555df2584e805ee8",
-      "rules_unique_to_this_source": 891
+      "sha256": "dd3e0b133e3bcef8468d687182d607d3447137a8165bed9c4f367c61f3b404cf",
+      "rules_unique_to_this_source": 869
     },
     {
       "name": "gitlab.com \u2014 fake.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/fake.txt",
-      "download_bytes": 209335,
-      "block_rules": 10106,
+      "download_bytes": 208605,
+      "block_rules": 10075,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "6b04a4467ffa5e552482ecf48c2b4a7b24178568c00985c1cc81f46bab21551c",
+      "sha256": "63014b86b3a80ed03151aff7fc041b44797cd19f61aea26af34fe243f1752e11",
       "rules_unique_to_this_source": 0
     },
     {
       "name": "gitlab.com \u2014 hoster.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/hoster.txt",
-      "download_bytes": 21241,
-      "block_rules": 1401,
+      "download_bytes": 21237,
+      "block_rules": 1402,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "2a321e2434318d098f8b347e1b10512518256d2fcf7e5ce0d7d94078c3319567",
+      "sha256": "7c2f3b206658853fcc25180aa5378b996b833c487440d1ba1f551fe4f570fa0c",
       "rules_unique_to_this_source": 310
     },
     {
       "name": "gitlab.com \u2014 tif.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.txt",
-      "download_bytes": 17035552,
-      "block_rules": 816933,
+      "download_bytes": 17016854,
+      "block_rules": 815512,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "a6c187ebf90aca11975934628ba4de514ee833e84ec444e716f9bd3d635284b9",
-      "rules_unique_to_this_source": 11
+      "sha256": "ce35102ce0a8d6e7dd4b712ae710a4f92cca7cab8cba81ffb8210ec30837390a",
+      "rules_unique_to_this_source": 6400
     },
     {
       "name": "gitlab.com \u2014 spam-tlds-adblock.txt",
@@ -648,18 +648,18 @@
       "block_rules": 11,
       "allow_rules": 0,
       "ignored_lines": 117,
-      "sha256": "4a154a7cc698992a8eea326ede3033fedf0eb7ea748ae12bee1f5e8bbfe11d0d",
+      "sha256": "186ef3d1c3101b0d28a643023c46193f1ecec5aa7651aa7b416fdcc4db55d56f",
       "rules_unique_to_this_source": 2
     },
     {
       "name": "gitlab.com \u2014 gambling.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/gambling.txt",
-      "download_bytes": 14340455,
-      "block_rules": 695202,
+      "download_bytes": 14430746,
+      "block_rules": 699519,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "bcd93d478d36e088db281a714f0c415e1e5eac3e9c97d38e266685f9c5b382ec",
-      "rules_unique_to_this_source": 673302
+      "sha256": "86845fef54dfebe4a45eed08795400722e0d2ba8cabe9dc66bba5278ad56ae1a",
+      "rules_unique_to_this_source": 677209
     },
     {
       "name": "gitlab.com \u2014 native.huawei.txt",
@@ -734,22 +734,22 @@
     {
       "name": "gitlab.com \u2014 nsfw.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/nsfw.txt",
-      "download_bytes": 1985890,
-      "block_rules": 102729,
+      "download_bytes": 2007860,
+      "block_rules": 103761,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "769b536cd0c91237b25ba2faca323596d0370936d05054daaefd2ab9cb9fa859",
-      "rules_unique_to_this_source": 98615
+      "sha256": "9e509698f10b0630bbe685542457cdd7e24ce40d29be043988a276d644c2eb9c",
+      "rules_unique_to_this_source": 99628
     },
     {
       "name": "gitlab.com \u2014 doh-vpn-proxy-bypass.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/doh-vpn-proxy-bypass.txt",
-      "download_bytes": 325045,
+      "download_bytes": 324952,
       "block_rules": 15795,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "d560f1446633a455e46d119fb8c92a1c586e25b0a556344971a99bf668923940",
-      "rules_unique_to_this_source": 11724
+      "sha256": "bd88a7be4181031320481f0b9461fb0cd31aa2f3114d06a1addadff542d93ec0",
+      "rules_unique_to_this_source": 11728
     },
     {
       "name": "gitlab.com \u2014 native.lgwebos.txt",
@@ -784,11 +784,11 @@
     {
       "name": "gitlab.com \u2014 popupads.txt",
       "url": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/popupads.txt",
-      "download_bytes": 1486673,
-      "block_rules": 69810,
+      "download_bytes": 1495000,
+      "block_rules": 70179,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "6fb57588cb3e6fc8df5975970664dd8df3c9b6d8bdf5ede1d118da5d14adf27f",
+      "sha256": "4a7340dbf7376c623966c4069be668262fc141c7a41f219731babfdaba4773af",
       "rules_unique_to_this_source": 0
     },
     {
@@ -804,12 +804,12 @@
     {
       "name": "hole.cert.pl \u2014 domains.txt",
       "url": "https://hole.cert.pl/domains/v2/domains.txt",
-      "download_bytes": 2731504,
-      "block_rules": 129504,
+      "download_bytes": 2768925,
+      "block_rules": 131302,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "4f8eff4d9be11e3809e4cf31fed7e86b14cc755ec245763ee418c3f993c76df5",
-      "rules_unique_to_this_source": 46
+      "sha256": "e1c0693dc5fc9112a778c5bfb8521ef33caafa3541ec15743d5671bc6e337645",
+      "rules_unique_to_this_source": 109
     },
     {
       "name": "someonewhocares.org \u2014 hosts",
@@ -824,12 +824,12 @@
     {
       "name": "raw.githubusercontent.com \u2014 hosts.txt",
       "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
-      "download_bytes": 59950,
-      "block_rules": 2178,
+      "download_bytes": 63861,
+      "block_rules": 2262,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "5d2d71b360c44ff4a29f66d89b13860e4957535887021ebf54bd097eac268301",
-      "rules_unique_to_this_source": 1195
+      "sha256": "d61898ef61e3ca0bc6698e4e7a750e7dae0f3ed27271b25ca65666c787af6547",
+      "rules_unique_to_this_source": 1203
     },
     {
       "name": "raw.githubusercontent.com \u2014 windows10-spying-erm-i-mean-telemetry-lol.txt",
@@ -864,22 +864,22 @@
     {
       "name": "raw.githubusercontent.com \u2014 advertisement.txt",
       "url": "https://raw.githubusercontent.com/hemiipatu/PiHoleBlocklists/master/blocklists/advertisement.txt",
-      "download_bytes": 4708807,
-      "block_rules": 163789,
+      "download_bytes": 4905607,
+      "block_rules": 170840,
       "allow_rules": 0,
       "ignored_lines": 1,
-      "sha256": "0526f8c139051582a988c0ea5c3d794f9c0ff50eeb62626fe085a330aeba3972",
-      "rules_unique_to_this_source": 1653
+      "sha256": "b095fe1a3c160c959b643adc060db1881d614e9acbf8c0e4b33f5041a4e50f11",
+      "rules_unique_to_this_source": 1655
     },
     {
       "name": "raw.githubusercontent.com \u2014 malware.txt",
       "url": "https://raw.githubusercontent.com/hemiipatu/PiHoleBlocklists/master/blocklists/malware.txt",
-      "download_bytes": 21115565,
-      "block_rules": 816837,
+      "download_bytes": 21327555,
+      "block_rules": 825216,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "7900f051bd56bc66ebe490f7ccd4090147179e7138c9d05144c92d3355c66824",
-      "rules_unique_to_this_source": 0
+      "sha256": "e585e9318e9c1f8778b466816ae38462003d38f1b3d481d4576f7a9b8e390931",
+      "rules_unique_to_this_source": 773
     },
     {
       "name": "raw.githubusercontent.com \u2014 ads-and-trackers.txt",
@@ -889,7 +889,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "7bcdcfd2d9d80054ef7030c8bb1f5bcc37acba966fbf6fa0e86ad025108a2369",
-      "rules_unique_to_this_source": 194
+      "rules_unique_to_this_source": 193
     },
     {
       "name": "raw.githubusercontent.com \u2014 GoodbyeAds.txt",
@@ -899,7 +899,7 @@
       "allow_rules": 0,
       "ignored_lines": 71,
       "sha256": "3ece2c35d8cb86f21c66baf1d6e9077403c8efdc11791dcb1bc47f399689f53f",
-      "rules_unique_to_this_source": 139402
+      "rules_unique_to_this_source": 139403
     },
     {
       "name": "raw.githubusercontent.com \u2014 adguarddns-justdomains.txt",
@@ -909,7 +909,7 @@
       "allow_rules": 0,
       "ignored_lines": 0,
       "sha256": "9426d01377a68572d3efc4f1f29ed626e8f0f5b7133861033cf47a343dd85d4c",
-      "rules_unique_to_this_source": 19678
+      "rules_unique_to_this_source": 19673
     },
     {
       "name": "raw.githubusercontent.com \u2014 hosts.txt",
@@ -924,12 +924,12 @@
     {
       "name": "phishing.army \u2014 phishing_army_blocklist_extended.txt",
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
-      "download_bytes": 3238452,
-      "block_rules": 148420,
+      "download_bytes": 3277095,
+      "block_rules": 150268,
       "allow_rules": 0,
       "ignored_lines": 0,
-      "sha256": "28453a6608deb7ba9d161351bc5aae3dc94f486a6e2e0927b9b339f6bba173f2",
-      "rules_unique_to_this_source": 1029
+      "sha256": "4521d3dbc4a4976353c96953cb3ea252c0b09ed4298b451076e367553a2ca0d0",
+      "rules_unique_to_this_source": 1026
     },
     {
       "name": "raw.githubusercontent.com \u2014 adservers.txt",
@@ -964,62 +964,62 @@
     {
       "name": "raw.githubusercontent.com \u2014 all_malicious.txt",
       "url": "https://raw.githubusercontent.com/Tempest-Solutions-Company/pihole_blocklists/refs/heads/main/all_malicious.txt",
-      "download_bytes": 29476233,
-      "block_rules": 1141883,
+      "download_bytes": 29492311,
+      "block_rules": 1142318,
       "allow_rules": 0,
       "ignored_lines": 8208,
-      "sha256": "a216c68a036f4113fe81db849d057ec92aff47247ee0e9e95880bf9030030e37",
-      "rules_unique_to_this_source": 887299
+      "sha256": "c46416eefc6a6839d3e78384522e896199780d92ef1d9955cc626da43fd234a0",
+      "rules_unique_to_this_source": 886439
     }
   ],
   "chunks": [
     {
       "filename": "blocklist-01.txt",
-      "block_rules": 726561,
-      "bytes": 15921987,
-      "sha256": "d3ce17d23a85015daaae23704b345aa513ccc3681ff23cd1060a71e7d69dca0d"
+      "block_rules": 729252,
+      "bytes": 15976614,
+      "sha256": "96e7cec78d4527204094d26219917535459795dd75a4bee29290af5c3b28e9a7"
     },
     {
       "filename": "blocklist-02.txt",
-      "block_rules": 725330,
-      "bytes": 15905158,
-      "sha256": "9d6b57985f9e140272af7e5fa3ff882bd6b2a3a64aa9eebfa681b936f11d270b"
+      "block_rules": 728122,
+      "bytes": 15962164,
+      "sha256": "d51a7d665289777bd160a63c99e5c63250b2a8993c5a1e9a05693a9b70d50f45"
     },
     {
       "filename": "blocklist-03.txt",
-      "block_rules": 726102,
-      "bytes": 15913899,
-      "sha256": "57f1984aac3e2395c1d92ae636f9c11af253342a248812fabf5655dd26989bc0"
+      "block_rules": 728813,
+      "bytes": 15969072,
+      "sha256": "fc4a5188c5f9828f59face8f9d47b5270569916a63fd37eb4b7a6689ef057536"
     },
     {
       "filename": "blocklist-04.txt",
-      "block_rules": 725817,
-      "bytes": 15911098,
-      "sha256": "b7ac3319108759aff27c250c67ee1ac0d258907df8b4ad05f600a984274f141e"
+      "block_rules": 728505,
+      "bytes": 15966211,
+      "sha256": "42ea2b7279952c919da3d6e4719faf01b709b0d6dc2f5badaa6c4d7489ace2b2"
     },
     {
       "filename": "blocklist-05.txt",
-      "block_rules": 726290,
-      "bytes": 15908344,
-      "sha256": "9dfe800bc185c296acc481ae416ea782e66c0c6716e8728a15f2e8148e0ed356"
+      "block_rules": 729080,
+      "bytes": 15964917,
+      "sha256": "b1f0af526d0f20293165718eaa60247c47fa892f2a471e244a425cd50fc332c5"
     },
     {
       "filename": "blocklist-06.txt",
-      "block_rules": 726675,
-      "bytes": 15931874,
-      "sha256": "1ff467abaf59053369d644e1e70d2ec7f1facc8791e8971a1debda17a29ad25b"
+      "block_rules": 729469,
+      "bytes": 15988766,
+      "sha256": "1a8f4605e1bde790d7040558afa684a5f001dcbbb94ca2cc6c6a7a53185c0f5e"
     },
     {
       "filename": "blocklist-07.txt",
-      "block_rules": 725678,
-      "bytes": 15907790,
-      "sha256": "8c87a980545d151c323b0c761beedacfa738fefae7e4cbdd23a00cd737a18ca8"
+      "block_rules": 728480,
+      "bytes": 15965251,
+      "sha256": "32d564ad5ef51fc66d0c45aa0a208ce2f32334e5eb4f2be91005752a09ae8c53"
     },
     {
       "filename": "blocklist-08.txt",
-      "block_rules": 727518,
-      "bytes": 15953204,
-      "sha256": "96642b63b6f6b44e49ca355330afcc40e3028402f175f78fda8f99702c930035"
+      "block_rules": 730278,
+      "bytes": 16008963,
+      "sha256": "eb86cdae37f385caacc71c0611afbfedf909ce9e8c38ffe220f308170f0c93b0"
     }
   ]
 }
